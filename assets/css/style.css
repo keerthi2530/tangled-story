@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Edu+NSW+ACT+Cursive:wght@400..700&family=Iosevka+Charon:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Syne+Mono&display=swap');
+
+
+body, html {
+  height: 100%;
+  margin: 0;
+  font: 400 15px/1.8 "Lato", sans-seri;
+   font-family: "Syne Mono", monospace;
+  color: #070000;
+}
+p{
+    font-size: 20px;
+}
+
+.bgimg-1, .bgimg-2, .bgimg-3, .bgimg-4,.bgimg-5,.bgimg-6,.bgimg-7,.bgimg-8,.bgimg-9,.bgimg-10,.bgimg-11,.bgimg-12,.bgimg-13,.bgimg-14,.bgimg-15,.bgimg-16,.bgimg-17,.bgimg-18,.bgimg-19 {
+  position: relative;
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+}
+.bgimg-1 {
+  background-image: url("../image/image1.jpg");
+  min-height: 100%;
+}
+
+.bgimg-2 {
+  background-image: url("../image/image2.jpg");
+  min-height: 600px;
+}
+
+.bgimg-3 {
+  background-image: url("../image/image3.jpg");
+  min-height: 600px;
+}
+.bgimg-4 {
+  background-image: url("../image/image4.jpg");
+  min-height: 600px;
+}
+
+.bgimg-5 {
+  background-image: url("../image/image.jpg");
+  min-height: 600px;
+}
+.bgimg-6 {
+  background-image: url("../image/image5.jpg");
+  min-height: 600px;
+}
+
+.bgimg-7 {
+  background-image: url("../image/image6.jpg");
+  min-height: 600px;
+}
+.bgimg-8 {
+  background-image: url("../image/image7.jpg");
+  min-height: 600px;
+}
+
+.bgimg-9 {
+  background-image: url("../image/image8.jpg");
+  min-height: 600px;
+}
+.bgimg-10 {
+  background-image: url("../image/image9.jpg");
+  min-height: 600px;
+}
+.bgimg-11 {
+  background-image: url("../image/image10.jpg");
+  min-height: 600px;
+}
+.bgimg-12 {
+  background-image: url("../image/image11.avif");
+  min-height: 600px;
+}
+.bgimg-13 {
+  background-image: url("../image/image12.jpg");
+  min-height: 600px;
+}
+.bgimg-14 {
+  background-image: url("../image/image13.jpg");
+  min-height: 800px;
+}
+.bgimg-15 {
+  background-image: url("../image/image14.jpg");
+  min-height: 600px;
+}
+.bgimg-16 {
+  background-image: url("../image/image15.webp");
+  min-height: 600px;
+}
+.bgimg-17 {
+  background-image: url("../image/image16.jpg");
+  min-height: 600px;
+}
+
+.bgimg-18 {
+  background-image: url("../image/image17.png");
+  min-height: 600px;
+}
+.bgimg-19 {
+  background-image: url("../image/image18.jpg");
+  min-height: 600px;
+}
+
+.caption {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 100%;
+  text-align: center;
+  color: #000;
+}
+
+.caption span.border {
+  
+  color: #050000;
+  padding: 18px;
+  font-size: 25px;
+  letter-spacing: 10px;
+}
+
+h3 {
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  font: 22px "Lato", sans-serif;
+  color: #111;
+    font-family: "Syne Mono", monospace;
+}
+
+/* Turn off parallax scrolling for tablets and phones */
+@media only screen and (max-device-width: 1024px) {
+  .bgimg-1, .bgimg-2, .bgimg-3 {
+    background-attachment: scroll;
+  }
+}
+.con-sty{
+     color: #030303;
+     background-color: #fc14b6;
+     background-image: radial-gradient(#f894da,#f864cc,#f60388);
+     text-align:center;padding:25px 40px;
+     text-align: justify
+
+}
